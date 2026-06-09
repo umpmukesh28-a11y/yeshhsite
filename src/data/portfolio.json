@@ -1,0 +1,75 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "MMK Silver",
+      "description": "Premium E-commerce platform for silver and jewellery.",
+      "link": "https://mmksilver.vercel.app/",
+      "tags": [
+        "E-commerce",
+        "Next.js",
+        "MongoDB"
+      ],
+      "photoUrl": ""
+    },
+    {
+      "id": "2",
+      "title": "PSK Sand",
+      "description": "Industrial supply chain and logistics management solution.",
+      "link": "https://psksand.vercel.app/",
+      "tags": [
+        "Logistics",
+        "Business",
+        "React"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Paws and Play",
+      "description": "Interactive platform for pet services and community.",
+      "link": "https://paws-and-play-two.vercel.app",
+      "tags": [
+        "Pet Care",
+        "Community",
+        "Fullstack"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Rainbow Dental",
+      "description": "Modern healthcare appointment and patient management system.",
+      "link": "https://rainbow-dental-iota.vercel.app",
+      "tags": [
+        "Healthcare",
+        "SaaS",
+        "Next.js"
+      ]
+    }
+  ],
+  "team": [
+    {
+      "id": "1",
+      "name": "Mukeshwaran",
+      "role": "Founder & Developer",
+      "age": 18,
+      "education": "3rd-year Diploma in Computer Technology",
+      "specialty": "Frontend Specialist & UI Architect",
+      "email": "umpmukesh28@gmail.com",
+      "phone": "+91 8754922805",
+      "photoUrl": "",
+      "description": "Passionate Frontend Developer and UI/UX Designer specializing in building visually stunning, accessible, and high-performance user interfaces with React and Next.js."
+    },
+    {
+      "id": "2",
+      "name": "Yeshhwin",
+      "role": "Founder & Developer",
+      "age": 19,
+      "education": "3rd-year Diploma in Computer Technology",
+      "specialty": "Backend Architect & Systems Engineer",
+      "email": "yeshhwinb@gmail.com",
+      "phone": "+91 8300246036",
+      "photoUrl": "",
+      "description": "Dedicated Backend Engineer and Systems Architect focused on designing highly scalable, secure, and robust server systems, APIs, and file-based dynamic databases."
+    }
+  ]
+}
