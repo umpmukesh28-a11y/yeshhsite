@@ -45,6 +45,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  verification: {
+    google: "google633975c870558f4d",
+  },
   openGraph: {
     title: "YESHHSITE DEVELOPMENT | Web Development Company in Attur, Salem, Tamil Nadu",
     description: "Leading web agency in Salem, Tamil Nadu specializing in Next.js, React, and high-performance custom SaaS solutions.",
